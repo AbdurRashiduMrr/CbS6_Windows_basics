@@ -1,0 +1,111 @@
+﻿================================================================================
+                    WINDOWS FIREWALL RULES REPORT
+================================================================================
+Computer: WINDOWS-11-JI-C
+Date: 06.12.2025 16:35:20
+User: q
+================================================================================
+
+Total Custom Rules: 8
+
+================================================================================
+
+Rule Name       Enabled Direction Protocol Local Port Remote Port Action Profile
+---------       ------- --------- -------- ---------- ----------- ------ -------
+Block_http_conn Yes       Inbound TCP      80         Any          Block Any    
+Allow_rdp_conn  Yes       Inbound TCP      3389       Any          Allow Any    
+Block_ftp_conn  Yes      Outbound TCP      21         Any          Block Any    
+Block_ping_conn Yes       Inbound ICMPv4   Any        Any          Block Any    
+Block_http_conn Yes       Inbound TCP      80         Any          Block Any    
+Allow_rdp_conn  Yes       Inbound TCP      3389       Any          Allow Any    
+Block_ftp_conn  Yes      Outbound TCP      21         Any          Block Any    
+Block_ping_conn Yes       Inbound ICMPv4   Any        Any          Block Any    
+
+
+
+
+================================================================================
+                    DETAILED INFORMATION
+================================================================================
+
+Rule Name: Block_http_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Inbound
+  Action:       Block
+  Profile:      Any
+  Protocol:     TCP
+  Local Port:   80
+  Remote Port:  Any
+
+Rule Name: Allow_rdp_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Inbound
+  Action:       Allow
+  Profile:      Any
+  Protocol:     TCP
+  Local Port:   3389
+  Remote Port:  Any
+
+Rule Name: Block_ftp_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Outbound
+  Action:       Block
+  Profile:      Any
+  Protocol:     TCP
+  Local Port:   21
+  Remote Port:  Any
+
+Rule Name: Block_ping_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Inbound
+  Action:       Block
+  Profile:      Any
+  Protocol:     ICMPv4
+  Local Port:   Any
+  Remote Port:  Any
+
+Rule Name: Block_http_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Inbound
+  Action:       Block
+  Profile:      Any
+  Protocol:     TCP
+  Local Port:   80
+  Remote Port:  Any
+
+Rule Name: Allow_rdp_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Inbound
+  Action:       Allow
+  Profile:      Any
+  Protocol:     TCP
+  Local Port:   3389
+  Remote Port:  Any
+
+Rule Name: Block_ftp_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Outbound
+  Action:       Block
+  Profile:      Any
+  Protocol:     TCP
+  Local Port:   21
+  Remote Port:  Any
+
+Rule Name: Block_ping_conn
+--------------------------------------------------------------------------------
+  Enabled:      True
+  Direction:    Inbound
+  Action:       Block
+  Profile:      Any
+  Protocol:     ICMPv4
+  Local Port:   Any
+  Remote Port:  Any
+
+================================================================================
